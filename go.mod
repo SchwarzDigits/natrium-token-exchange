@@ -4,7 +4,7 @@ go 1.26.7
 
 require (
 	filippo.io/edwards25519 v1.2.0
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/prometheus/client_golang v1.24.1
 	github.com/stretchr/testify v1.12.1
 	golang.org/x/sys v0.47.0
